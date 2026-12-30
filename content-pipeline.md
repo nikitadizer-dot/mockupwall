@@ -1,5 +1,10 @@
 # Content Pipeline — mockupwall.com
 
+> **Since 2026-12-30:** the owner lets the weekly run publish straight to `main`
+> once the build and checks pass, with no PR. This replaces the PR and
+> owner-merge steps below. The weekly routine and article limits for all three
+> sites are in `seo/STRATEGY.md` of the easylight-site repository.
+
 Working document for the automated article run for **MockupWall** (the site for
 the Wallapp – Gallery Wall Designer iOS app). Modeled on the mockuptool.app
 pipeline. Every article passes each gate or gets rejected. The final gate is
