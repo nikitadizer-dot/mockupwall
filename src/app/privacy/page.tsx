@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Privacy Policy – MockupWall',
   description:
     'Privacy Policy for MockupWall, the AI wall art mockup generator for iOS. Learn what data the app accesses and how it is used.',
-  alternates: { canonical: 'https://www.mockupwall.com/privacy/' },
+  alternates: { canonical: 'https://mockupwall.com/privacy/' },
 }
 
 export default function Privacy() {

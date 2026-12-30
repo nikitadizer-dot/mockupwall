@@ -4,7 +4,7 @@ Marketing site for **Wallapp – Gallery Wall Designer** (iOS) — an AI wall-ar
 mockup generator that places artwork, prints, and posters into realistic
 interior scenes at true scale.
 
-- **Live domain:** https://www.mockupwall.com
+- **Live domain:** https://mockupwall.com
 - **App Store:** https://apps.apple.com/us/app/wallapp-gallery-wall-designer/id6800613900
 - **Stack:** Next.js 15 (App Router, `output: 'export'` static site)
 

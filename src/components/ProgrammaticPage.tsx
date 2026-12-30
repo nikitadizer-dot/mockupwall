@@ -12,7 +12,7 @@ import {
 import { postsLinkingTo } from '@/data/blog'
 
 const APP_STORE_URL = 'https://apps.apple.com/us/app/wallapp-gallery-wall-designer/id6800613900'
-const SITE_URL = 'https://www.mockupwall.com'
+const SITE_URL = 'https://mockupwall.com'
 
 const imagePairs = [
   { before: '/assets/before-1.png', after: '/assets/after-1.png' },

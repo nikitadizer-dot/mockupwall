@@ -1,6 +1,6 @@
 import ToolbarShowcase from '@/components/ToolbarShowcase'
 
-const SITE_URL = 'https://www.mockupwall.com'
+const SITE_URL = 'https://mockupwall.com'
 
 const videos = [
   {

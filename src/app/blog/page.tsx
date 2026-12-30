@@ -5,7 +5,7 @@ import SiteFooter from '@/components/SiteFooter'
 import FadeUpObserver from '@/components/FadeUpObserver'
 import { blogPosts } from '@/data/blog'
 
-const SITE_URL = 'https://www.mockupwall.com'
+const SITE_URL = 'https://mockupwall.com'
 
 export const metadata: Metadata = {
   title: 'Blog – MockupWall',

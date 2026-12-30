@@ -6,11 +6,10 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 const oswald = Oswald({ subsets: ['latin'], weight: ['500', '700'], variable: '--font-oswald' })
 
 const APP_STORE_URL = 'https://apps.apple.com/us/app/wallapp-gallery-wall-designer/id6800613900'
-const SITE_URL = 'https://www.mockupwall.com'
+const SITE_URL = 'https://mockupwall.com'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  verification: { google: 'qdHcHaDdPZWjOxnsxf3dEGcuzxNVNbmyqlGBCBTTjEE' },
   title: 'Wallapp – Gallery Wall Designer & Wall Art Mockup App',
   description:
     'Wallapp (MockupWall) is a free gallery wall designer and wall art mockup generator for iOS. Place your art, prints, and posters in realistic rooms with true scale, frames, and shadows — in seconds.',

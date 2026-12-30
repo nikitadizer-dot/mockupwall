@@ -4,7 +4,7 @@ import { blogPosts } from '@/data/blog'
 
 export const dynamic = 'force-static'
 
-const SITE_URL = 'https://www.mockupwall.com'
+const SITE_URL = 'https://mockupwall.com'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

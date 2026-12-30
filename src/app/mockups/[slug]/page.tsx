@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation'
 import ProgrammaticPageView from '@/components/ProgrammaticPage'
 import { getPage, getPagesByGroup, pagePath } from '@/data/programmatic'
 
-const SITE_URL = 'https://www.mockupwall.com'
+const SITE_URL = 'https://mockupwall.com'
 
 export function generateStaticParams() {
   return getPagesByGroup('mockups').map((p) => ({ slug: p.slug }))

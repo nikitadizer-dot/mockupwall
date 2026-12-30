@@ -15,7 +15,7 @@ const widgets = {
   'before-after': BeforeAfterWidget,
 } as const
 
-const SITE_URL = 'https://www.mockupwall.com'
+const SITE_URL = 'https://mockupwall.com'
 
 export function generateStaticParams() {
   return blogPosts.map((p) => ({ slug: p.slug }))

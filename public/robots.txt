@@ -25,4 +25,4 @@ Allow: /
 User-agent: facebookexternalhit
 Allow: /
 
-Sitemap: https://www.mockupwall.com/sitemap.xml
+Sitemap: https://mockupwall.com/sitemap.xml

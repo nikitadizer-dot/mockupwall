@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Terms of Use – MockupWall',
   description:
     'Terms of Use for MockupWall, the AI wall art mockup generator for iOS. Read the rules for using the app and its AI-generated content.',
-  alternates: { canonical: 'https://www.mockupwall.com/terms/' },
+  alternates: { canonical: 'https://mockupwall.com/terms/' },
 }
 
 export default function Terms() {
