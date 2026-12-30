@@ -8,11 +8,13 @@ import FadeUpObserver from '@/components/FadeUpObserver'
 import { blogPosts, getPost, relatedPosts } from '@/data/blog'
 import { programmaticPages, pagePath } from '@/data/programmatic'
 import PhotoChecklist from '@/components/widgets/PhotoChecklist'
+import WallArtCalculator from '@/components/widgets/WallArtCalculator'
 import BeforeAfterWidget from '@/components/widgets/BeforeAfterWidget'
 
 const widgets = {
   'photo-checklist': PhotoChecklist,
   'before-after': BeforeAfterWidget,
+  'wall-art-calculator': WallArtCalculator,
 } as const
 
 const SITE_URL = 'https://mockupwall.com'

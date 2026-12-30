@@ -63,6 +63,11 @@ const SiteFooter = () => {
                 </li>
               ))}
               <li>
+                <Link href="/tools/wall-art-size-calculator/" className={footerLinkClass}>
+                  Wall Art Size Calculator
+                </Link>
+              </li>
+              <li>
                 <Link href="/blog/" className={footerLinkClass}>
                   Blog
                 </Link>

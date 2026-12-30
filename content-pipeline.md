@@ -79,18 +79,18 @@ High-intent wall-art / art-selling keywords. Burns ~3/week — keep ≥6 queued.
 | how to sell art prints online — a beginner's guide (broad head term; supports /for/artists/) | guide | published (2026-11-13) |
 | best art mockup generators 2026 (list/comparison; captures "best X" demand) | comparison | queued |
 | what size should wall art be (buyer intent; supports true-scale angle) | definition | published (2026-11-08) |
-| how to price art prints (seller intent; supports /for/artists/) | how-to | queued |
-| framed vs unframed prints — what sells better (comparison; supports /mockups/framed-print/) | comparison | queued |
+| how to price art prints (seller intent; supports /for/artists/) | how-to | published (2026-12-30) |
+| framed vs unframed prints — what sells better (comparison; supports /mockups/framed-print/) | comparison | published (2026-12-30) |
 | print-on-demand wall art — how to stand out (supports /for/print-on-demand/) | how-to | queued |
 | how to make an Etsy listing for art prints (step-by-step; supports /for/etsy-art-sellers/) | how-to | queued |
 | room mockups for art — see art on your wall (supports /tools/room-visualizer/) | how-to | queued |
 | how to display art on social media / Instagram (supports /tools/art-video-generator/) | how-to | queued |
 | ArtPlacer vs Placeit vs app alternatives (comparison; supports /alternatives/) | comparison | queued |
 | how to photograph a painting (detail; photography cluster) | how-to | queued |
-| mat and frame guide — choosing framing for prints (supports /mockups/framed-print/) | guide | queued |
+| mat and frame guide — choosing framing for prints (supports /mockups/framed-print/) | guide | published (2026-12-30) |
 | how interior designers present art to clients (supports /for/interior-designers/) | how-to | queued |
 | selling fine-art photography prints (supports /for/photographers/ + /mockups/photography/) | how-to | queued |
-| gallery wall spacing and hanging guide (supports /mockups/gallery-wall/) | how-to | queued |
+| gallery wall spacing and hanging guide (supports /mockups/gallery-wall/) | how-to | published (2026-12-30) |
 | how to make product photos for art without a studio (supports /mockups/art-print/) | how-to | queued |
 
 ## Notes

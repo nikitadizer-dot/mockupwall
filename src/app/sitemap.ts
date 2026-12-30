@@ -4,37 +4,45 @@ import { blogPosts } from '@/data/blog'
 
 export const dynamic = 'force-static'
 
+// Date of the last substantive change to static pages. Update it with the content, not on every build.
+const PAGES_UPDATED = new Date('2026-12-30')
 const SITE_URL = 'https://mockupwall.com'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: SITE_URL,
-      lastModified: new Date(),
+      lastModified: PAGES_UPDATED,
       changeFrequency: 'monthly',
       priority: 1,
     },
     {
       url: `${SITE_URL}/privacy/`,
-      lastModified: new Date(),
+      lastModified: PAGES_UPDATED,
       changeFrequency: 'yearly',
       priority: 0.3,
     },
     {
       url: `${SITE_URL}/terms/`,
-      lastModified: new Date(),
+      lastModified: PAGES_UPDATED,
       changeFrequency: 'yearly',
       priority: 0.3,
     },
     ...programmaticPages.map((page) => ({
       url: `${SITE_URL}${pagePath(page)}`,
-      lastModified: new Date(),
+      lastModified: PAGES_UPDATED,
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     })),
     {
+      url: `${SITE_URL}/tools/wall-art-size-calculator/`,
+      lastModified: PAGES_UPDATED,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    },
+    {
       url: `${SITE_URL}/blog/`,
-      lastModified: new Date(),
+      lastModified: PAGES_UPDATED,
       changeFrequency: 'weekly' as const,
       priority: 0.6,
     },
