@@ -10,6 +10,7 @@ const SITE_URL = 'https://www.mockupwall.com'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  verification: { google: 'qdHcHaDdPZWjOxnsxf3dEGcuzxNVNbmyqlGBCBTTjEE' },
   title: 'Wallapp – Gallery Wall Designer & Wall Art Mockup App',
   description:
     'Wallapp (MockupWall) is a free gallery wall designer and wall art mockup generator for iOS. Place your art, prints, and posters in realistic rooms with true scale, frames, and shadows — in seconds.',
